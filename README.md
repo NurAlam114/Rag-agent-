@@ -23,7 +23,8 @@ The system stores company knowledge in Pinecone and uses AI to answer customer q
 
 ---
 
-# Workflow 1 – Knowledge Ingestion
+# Workflow 1 – Google Drive to Pinecone Knowledge Base
+
 
 Purpose:
 Store company knowledge into Pinecone.
@@ -44,7 +45,7 @@ This workflow only needs to run when the knowledge base is created or updated.
 
 ---
 
-# Workflow 2 – AI Customer Support (RAG)
+# Workflow 2 – Loveable Form to RAG Email
 
 Purpose:
 Answer customer questions using the stored knowledge.
@@ -71,7 +72,8 @@ This workflow runs whenever a customer submits a query.
 
 ## Project Architecture
 
-Workflow 1:
+Workflow 1: Google Drive to Pinecone Knowledge Base
+
 
 Google Docs
 → Gemini Embeddings
